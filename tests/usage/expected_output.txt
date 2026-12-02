@@ -1,0 +1,1 @@
+Usage: ./ex5.out <company_name> <token_budget>

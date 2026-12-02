@@ -1,0 +1,275 @@
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Claudius [PRO] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Enter model (0=NANO, 1=MINI, 2=PRO, 3=ULTRA):
+Gipity [NANO] joined PromptAndPray. "How can I help you today?"
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Agent already exists.
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Company: PromptAndPray
+Budget: 100 tokens
+Agents: 2
+	Claudius [PRO] backlog: 0, done: 0, hallucinated: 0
+	Gipity [NANO] backlog: 0, done: 0, hallucinated: 0
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+"center a div" was added to Gipity's backlog.
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+"rewrite everything in Rust" was added to Gipity's backlog.
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+Invalid difficulty, enter again:
+Invalid difficulty, enter again:
+"fix one bug, add two" was added to Gipity's backlog.
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Enter task name:
+Enter difficulty (1-10):
+"write unit tests" was added to Claudius's backlog.
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Agent: Gipity [NANO]
+Tokens used: 0
+Backlog:
+	1. center a div (difficulty 2)
+	2. fix one bug, add two (difficulty 7)
+	3. rewrite everything in Rust (difficulty 9)
+History:
+=== PromptAndPray | 100 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Gipity completed "center a div" for 2 tokens. It works on my machine!
+=== PromptAndPray | 98 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Gipity hallucinated "fix one bug, add two" for 7 tokens. You're absolutely right!
+=== PromptAndPray | 91 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Enter task name:
+Enter target agent name:
+"write unit tests" is now Gipity's problem.
+=== PromptAndPray | 91 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Gipity hallucinated "write unit tests" for 4 tokens. You're absolutely right!
+=== PromptAndPray | 87 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Claudius has nothing to do. Touching grass.
+=== PromptAndPray | 87 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Enter task name:
+Task not found.
+=== PromptAndPray | 87 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Agent: Gipity [NANO]
+Tokens used: 13
+Backlog:
+	1. rewrite everything in Rust (difficulty 9)
+History:
+	1. write unit tests (difficulty 4) [HALLUCINATED]
+	2. fix one bug, add two (difficulty 7) [HALLUCINATED]
+	3. center a div (difficulty 2) [DONE]
+=== PromptAndPray | 87 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Company: PromptAndPray
+Budget: 87 tokens
+Agents: 2
+	Claudius [PRO] backlog: 0, done: 0, hallucinated: 0
+	Gipity [NANO] backlog: 1, done: 1, hallucinated: 2
+=== PromptAndPray | 87 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Enter agent name:
+Claudius was replaced by a shell script.
+=== PromptAndPray | 87 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+Company: PromptAndPray
+Budget: 87 tokens
+Agents: 1
+	Gipity [NANO] backlog: 1, done: 1, hallucinated: 2
+=== PromptAndPray | 87 tokens left ===
+1. Hire agent
+2. Fire agent
+3. Assign task
+4. Cancel task
+5. Delegate task
+6. Run agent
+7. Print agent
+8. Print company
+9. Exit
+PromptAndPray pivoted to blockchain. Goodbye!
